@@ -1,0 +1,107 @@
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.dashboard {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+.dashboard-header {
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.dashboard-header p,
+.account-card p {
+  color: #6b7280;
+}
+
+.summary-card {
+  background: #172554;
+  color: white;
+  padding: 28px;
+  border-radius: 14px;
+  margin-bottom: 35px;
+}
+
+.summary-card p {
+  color: #dbeafe;
+}
+
+.summary-card h2 {
+  font-size: 36px;
+  margin: 12px 0;
+  color: white;
+}
+
+.accounts-section {
+  width: 100%;
+}
+
+.accounts-container {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(280px, 1fr)
+  );
+  gap: 20px;
+}
+
+.account-card {
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.account-card h2 {
+  color: #15803d;
+}
+
+.create-account-section {
+  margin-bottom: 35px;
+  padding: 24px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.create-account-section form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.create-account-section input {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.create-account-section button {
+  padding: 12px 20px;
+  background: #172554;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.create-account-section button:hover {
+  background: #1e40af;
+}
