@@ -3,6 +3,12 @@
 A full-stack payments ledger application built using Java 17,
 Spring Boot, PostgreSQL and React.
 
+## Application Dashboard
+
+The React-based dashboard provides an overview of account balances, active accounts, and an interface for creating new accounts.
+
+![Payments Ledger Dashboard](docs/dashboard.png)
+
 ## Technology Stack
 
 ### Backend
